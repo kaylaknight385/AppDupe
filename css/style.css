@@ -1,0 +1,251 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Optimist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+color: #333;
+line-height: 1.6;
+}
+
+/* Header */
+header {
+background: #004879;
+padding: 0 40px;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav {
+display: flex;
+align-items: center;
+height: 70px;
+max-width: 1400px;
+margin: 0 auto;
+}
+
+.logo {
+font-size: 28px;
+font-weight: bold;
+color: white;
+margin-right: 50px;
+text-decoration: none;
+}
+
+.nav-links {
+display: flex;
+gap: 35px;
+flex: 1;
+}
+
+.nav-links a,
+.sign-in {
+color: white;
+text-decoration: none;
+font-size: 15px;
+font-weight: 500;
+}
+
+.nav-links a {
+transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+opacity: 0.8;
+}
+
+.nav-right {
+display: flex;
+gap: 20px;
+align-items: center;
+}
+
+/* Hero */
+.hero {
+background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%);
+padding: 80px 40px;
+}
+
+.hero-container {
+max-width: 1400px;
+margin: 0 auto;
+display: flex;
+align-items: center;
+gap: 80px;
+}
+
+.hero-content {
+flex: 1;
+}
+
+.hero-content h1 {
+font-size: 52px;
+color: #004879;
+margin-bottom: 20px;
+font-weight: 700;
+line-height: 1.2;
+}
+
+.hero-content p {
+font-size: 20px;
+margin-bottom: 30px;
+}
+
+.cta-button,
+.promo-button {
+display: inline-block;
+padding: 16px 32px;
+text-decoration: none;
+border-radius: 4px;
+font-weight: 600;
+font-size: 16px;
+transition: background 0.2s;
+}
+
+.cta-button {
+background: #D93954;
+color: white;
+}
+
+.cta-button:hover {
+background: #c02844;
+}
+
+.hero-image {
+flex: 1;
+text-align: center;
+}
+
+.hero-image-placeholder {
+width: 100%;
+max-width: 500px;
+height: 380px;
+background: linear-gradient(135deg, #00a3e0 0%, #0074a3 100%);
+border-radius: 8px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 18px;
+}
+
+/* Sections */
+.products,
+.resources {
+padding: 80px 40px;
+}
+
+.products {
+background: white;
+}
+
+.resources {
+background: #f7f7f7;
+}
+
+.container,
+.footer-container {
+max-width: 1400px;
+margin: 0 auto;
+}
+
+h2 {
+text-align: center;
+font-size: 42px;
+color: #004879;
+margin-bottom: 50px;
+font-weight: 700;
+}
+
+.product-grid,
+.resources-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+gap: 30px;
+}
+
+.product-card,
+.resource-card {
+background: #f7f7f7;
+border-radius: 8px;
+overflow: hidden;
+transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resource-card {
+background: white;
+}
+
+.product-card:hover,
+.resource-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.product-image,
+.resource-image {
+width: 100%;
+height: 220px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 16px;
+}
+
+.product-image {
+background: linear-gradient(135deg, #00a3e0 0%, #0074a3 100%);
+}
+
+.resource-image {
+background: linear-gradient(135deg, #0074a3 0%, #004879 100%);
+}
+
+.product-content,
+.resource-content {
+padding: 30px;
+}
+
+.product-content h3,
+.resource-content h3 {
+color: #004879;
+margin-bottom: 15px;
+font-weight: 600;
+}
+
+.product-content h3 {
+font-size: 24px;
+}
+
+.resource-content h3 {
+font-size: 22px;
+margin-bottom: 12px;
+}
+
+.product-content p,
+.resource-content p {
+color: #666;
+margin-bottom: 20px;
+line-height: 1.6;
+}
+
+.resource-content p {
+margin-bottom: 0;
+}
+
+.learn-more {
+color: #D93954;
+text-decoration: none;
+font-weight: 600;
+font-size: 16px;
+transition: opacity 0.2s;
+}
+
+.learn-more:hover {
+opacity: 0.8;
+}
+
